@@ -1,0 +1,3 @@
+Welcome to the Fibonacci wiki!
+
+This program demonstrates the "Short circuiting" of using the golden ratio to calculate Fibonacci numbers.  Start by passing a low number to the program such as 3 or 5, look at the metrics and then pass a higher number such as 30 and then note the differences in the elapsed time and number of function calls. Note the elapsed time for the golden ratio method should remain relatively unchanged while the elapsed time and number of function calls for the recursive method both grow by enormous amounts.  This is known as exponential recursion and can humble even the most powerful computers quite quickly.
